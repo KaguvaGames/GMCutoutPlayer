@@ -36,7 +36,7 @@ cutout_draw(hero);
 | Skins and part variants | yes | also chosen by the game, part by part |
 | Meshes and their moving corners, order of triangles | yes | |
 | Sprite states and going over between them | yes | |
-| Masks with padding | yes | cut on the CPU, no surfaces. Not checked against the editor: no example file has one |
+| Masks with padding | yes | cut on the CPU, no surfaces. Checked against the editor with padding 0 only |
 | Events | yes | none is lost when the game stutters |
 | Empty parts, as places to attach things | yes | |
 | Smart limbs (IK) | as drawn | the file holds only their finished poses. Aim limbs in the game with `cutout_part_move` |
@@ -62,9 +62,18 @@ The self-test loads, plays, mixes and draws our two packages and 16 packages by 
 
 How right the drawing is:
 
+- **Against the editor itself** (SpriteLoop 0.15.0 on Windows, 20 December 2026). The editor exported a `.spla` package and its own PNG frames of the same animations, and a Windows build of GMCutoutPlayer drew that package. The project was an example character by other people (42 parts, 7 animations, 18 skins), so neither the package nor the pictures are in this repository. Our own `ticko.spla` and `tricky.spla` couldn't be used: the editor opens only its projects, not packages.
+
+  | What | Frames | Average difference | Pixels more than 16 of 255 apart |
+  |---|---|---|---|
+  | One animation in a skin of 13 variants, package and pictures at 100 % | 3 | 0.02 to 0.06 of 255 | 0.05 to 0.06 % |
+  | The same with a moving mesh and two masked parts added | 3 | 0.02 to 0.06 of 255 | 0.06 to 0.09 % |
+  | All 7 animations, package and pictures shrunk to 50 % | 21 | 0.14 to 0.20 of 255 | 0.3 to 0.5 % |
+
+  Every difference is on the edges of parts; the shapes, places, order, colours, tints, skins, mesh and masks are the same. At 50 % the editor draws its frames from the full-size artwork, while the package holds artwork already shrunk, so edges come out up to one pixel apart. That is in the package, not in the player: our own reader below gives the same result.
 - **Corners:** every corner of the frames we compared is within 0.001 pixels of `tools/reference/reference.py`.
-- **Pictures:** 16 pictures drawn by GameMaker differ from that program's by at most 0.1 of 255 on average, and 12 of 255 at the worst point.
-- `reference.py` shares no code with the player, but the same people wrote both from the same notes. It finds slips, not a wrong reading of the format. **No picture was compared with the editor's own output.**
+- **Pictures:** 16 pictures drawn by GameMaker differ from that program's by at most 0.1 of 255 on average, and 12 of 255 at the worst point. On the editor's package above the two agree to 0.001 of 255.
+- `reference.py` shares no code with the player, but the same people wrote both from the same notes.
 
 Never tried: a real phone or tablet, YYC builds, Opera GX, consoles, other browsers than Edge, GameMaker LTS 2026.
 

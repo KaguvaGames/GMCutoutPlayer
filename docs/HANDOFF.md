@@ -44,4 +44,6 @@ To go much further, masked parts would have to be cut in the shader, which needs
 
 ## Still to do
 
-A real phone, YYC, Opera GX, GameMaker LTS 2026, and a comparison with pictures from the editor itself.
+A real phone, YYC, Opera GX, GameMaker LTS 2026. The comparison with the editor (README) used one example project by other people: masks with padding, variants turned and moved at once, and meshFit variants were not in it.
+
+To compare again: the editor opens a `.spriteloop` project from its command line; its window is a WebView2, which `WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS=--remote-debugging-port=<n>` (with its own `WEBVIEW2_USER_DATA_FOLDER`) lets a script drive. Export a `.spla` and an image sequence at 100 % and draw the package with the self-test's picture check.

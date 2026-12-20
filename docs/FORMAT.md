@@ -53,9 +53,10 @@ Parts are drawn from the lowest `drawOrder + zOffset` to the highest. Equal ones
 
 ## Not certain
 
+Checked against SpriteLoop 0.15.0's own pictures (see the README): skew and rotation on one part (the order above is right), tints, moved variants, a moving mesh, and masks with `padding` 0.
+
 The example files we had don't show these, so we could not check them against the editor:
 
-- **Skew and rotation on one part.** Readers by other people don't agree whether skew or rotation comes first. We follow the order above.
 - **Variants that are turned and moved at the same time.** We turn the moved picture around the part's pivot.
-- **A variant on a part with a mesh.** We stretch it over the mesh.
-- **Masks.** No example file has one. A part with a mask shows where its source part is drawn; `padding` takes that many pixels off the source's edge.
+- **A variant on a part with a mesh** (`meshFit`). We stretch it over the mesh.
+- **Masks with padding.** A part with a mask shows where its source part is drawn; `padding` takes that many pixels off the source's edge.
