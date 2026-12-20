@@ -1,0 +1,264 @@
+{
+  "$GMProject": "v1",
+  "%Name": "GMCutoutPlayer",
+  "AudioGroups": [
+    {
+      "$GMAudioGroup": "v1",
+      "%Name": "audiogroup_default",
+      "exportDir": "",
+      "targets": -1,
+      "name": "audiogroup_default",
+      "resourceType": "GMAudioGroup",
+      "resourceVersion": "2.0"
+    }
+  ],
+  "configs": {
+    "children": [],
+    "name": "Default"
+  },
+  "defaultScriptType": 0,
+  "Folders": [
+    {
+      "$GMFolder": "",
+      "%Name": "GMCutoutPlayer",
+      "folderPath": "folders/GMCutoutPlayer.yy",
+      "name": "GMCutoutPlayer",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Demo",
+      "folderPath": "folders/Demo.yy",
+      "name": "Demo",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Objects",
+      "folderPath": "folders/Demo/Objects.yy",
+      "name": "Objects",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Rooms",
+      "folderPath": "folders/Demo/Rooms.yy",
+      "name": "Rooms",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Scripts",
+      "folderPath": "folders/Demo/Scripts.yy",
+      "name": "Scripts",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Sounds",
+      "folderPath": "folders/Demo/Sounds.yy",
+      "name": "Sounds",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    }
+  ],
+  "ForcedPrefabProjectReferences": [],
+  "IncludedFiles": [
+    {
+      "$GMIncludedFile": "",
+      "%Name": "ticko.golden.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "ticko.golden.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "ticko.pictures.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "ticko.pictures.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "ticko.spla",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "ticko.spla",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "tricky.golden.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "tricky.golden.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "tricky.pictures.json",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "tricky.pictures.json",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "tricky.spla",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "tricky.spla",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMIncludedFile": "",
+      "%Name": "tricky_packed.spla",
+      "CopyToMask": -1,
+      "filePath": "datafiles",
+      "name": "tricky_packed.spla",
+      "resourceType": "GMIncludedFile",
+      "resourceVersion": "2.0"
+    }
+  ],
+  "isEcma": false,
+  "LibraryEmitters": [],
+  "MetaData": {
+    "IDEVersion": "2024.14.4.222"
+  },
+  "resources": [
+    {
+      "id": {
+        "name": "CutoutPlayer",
+        "path": "scripts/CutoutPlayer/CutoutPlayer.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "CutoutPlayer_draw",
+        "path": "scripts/CutoutPlayer_draw/CutoutPlayer_draw.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "CutoutPlayer_load",
+        "path": "scripts/CutoutPlayer_load/CutoutPlayer_load.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "CutoutPlayer_pose",
+        "path": "scripts/CutoutPlayer_pose/CutoutPlayer_pose.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "CutoutPlayer_zip",
+        "path": "scripts/CutoutPlayer_zip/CutoutPlayer_zip.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_demo",
+        "path": "scripts/scr_demo/scr_demo.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_tests",
+        "path": "scripts/scr_tests/scr_tests.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_tests_player",
+        "path": "scripts/scr_tests_player/scr_tests_player.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "shd_cutoutplayer",
+        "path": "shaders/shd_cutoutplayer/shd_cutoutplayer.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "shd_cutoutplayer_inset",
+        "path": "shaders/shd_cutoutplayer_inset/shd_cutoutplayer_inset.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "shd_cutoutplayer_mask",
+        "path": "shaders/shd_cutoutplayer_mask/shd_cutoutplayer_mask.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "shd_cutoutplayer_page",
+        "path": "shaders/shd_cutoutplayer_page/shd_cutoutplayer_page.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "shd_demo_grey",
+        "path": "shaders/shd_demo_grey/shd_demo_grey.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_app",
+        "path": "objects/obj_app/obj_app.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_main",
+        "path": "rooms/rm_main/rm_main.yy"
+      }
+    }
+  ],
+  "RoomOrderNodes": [
+    {
+      "roomId": {
+        "name": "rm_main",
+        "path": "rooms/rm_main/rm_main.yy"
+      }
+    }
+  ],
+  "templateType": "game",
+  "TextureGroups": [
+    {
+      "$GMTextureGroup": "",
+      "%Name": "Default",
+      "autocrop": true,
+      "border": 2,
+      "compressFormat": "bz2",
+      "customOptions": "",
+      "directory": "",
+      "groupParent": null,
+      "isScaled": true,
+      "loadType": "default",
+      "mipsToGenerate": 0,
+      "targets": -1,
+      "name": "Default",
+      "resourceType": "GMTextureGroup",
+      "resourceVersion": "2.0"
+    }
+  ],
+  "name": "GMCutoutPlayer",
+  "resourceType": "GMProject",
+  "resourceVersion": "2.0"
+}

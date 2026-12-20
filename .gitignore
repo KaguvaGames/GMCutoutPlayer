@@ -1,0 +1,8 @@
+# what builds and tests leave behind
+output/
+out/
+__pycache__/
+*.pyc
+.DS_Store
+# other people's example files, only for tests: never share them
+source/GMCutoutPlayer_gml/datafiles/ref/
