@@ -106,6 +106,11 @@ Time for one frame in milliseconds, updating and drawing together, the best of 6
 - **Aim**: the arm and the item in the hand point at the mouse.
 - **Crowd**: 300 characters with the time they take.
 
+## Support
+
+GMSpriteLoop is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 Free, also in games you sell, with one line in the credits: *Uses GMCutoutPlayer by Kaguva Games*. See [LICENSE](LICENSE). [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt) goes with your game too.
