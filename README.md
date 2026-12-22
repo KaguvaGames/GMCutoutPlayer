@@ -56,6 +56,8 @@ The points of the format we could not check are listed at the end of [docs/FORMA
 | Linux | 742 passed, 0 failed | Ubuntu in a virtual machine |
 | iOS | 742 passed, 0 failed | simulator only, iOS 27 |
 | Android | 742 passed, 0 failed | emulator only, Android 15 |
+| iPhone 13 | 742 passed, 0 failed | a real phone, 22 December 2026 |
+| Pixel 9 | 742 passed, 0 failed | a real phone, Android 17, 22 December 2026 |
 | HTML5 | 552 passed, 0 failed | Edge, without a window. It tries 60 damaged files instead of 250 |
 
 The self-test loads, plays, mixes and draws our two packages and 16 packages by others, refuses damaged files, and checks that all memory is given back. The packages by others are not in this repository, so your own run makes fewer checks.
@@ -75,7 +77,7 @@ How right the drawing is:
 - **Pictures:** 16 pictures drawn by GameMaker differ from that program's by at most 0.1 of 255 on average, and 12 of 255 at the worst point. On the editor's package above the two agree to 0.001 of 255.
 - `reference.py` shares no code with the player, but the same people wrote both from the same notes.
 
-Never tried: a real phone or tablet, YYC builds, Opera GX, consoles, other browsers than Edge, GameMaker LTS 2026.
+Never tried: a tablet, the speed test on a real phone, YYC builds, Opera GX, consoles, other browsers than Edge, GameMaker LTS 2026.
 
 ## How many characters
 

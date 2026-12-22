@@ -1,6 +1,6 @@
 # From SSH: runs run_windows.ps1 as a one-time scheduled task in the logged-in desktop session (a game started
 # straight from SSH runs in session 0 and cannot open a window) and prints its transcript. -Web runs tools\web\run_web.ps1 instead.
-param([string]$Work = 'C:\lxt\gmcutoutplayer\win', [string]$TaskName = 'lxt_cutoutplayer', [int]$Seconds = 240, [string]$Project = '', [string]$Name = 'GMCutoutPlayer', [string]$Run = 'autotest', [switch]$YYC, [switch]$Web, [switch]$NoBuild)
+param([string]$Work = (Join-Path $env:TEMP 'GMCutoutPlayer\win'), [string]$TaskName = 'gmcutoutplayer_test', [int]$Seconds = 240, [string]$Project = '', [string]$Name = 'GMCutoutPlayer', [string]$Run = 'autotest', [switch]$YYC, [switch]$Web, [switch]$NoBuild)
 $script = Join-Path $PSScriptRoot $(if ($Web) { '..\web\run_web.ps1' } else { 'run_windows.ps1' })
 New-Item -ItemType Directory -Force $Work | Out-Null
 $log = "$Work\task.log"; $done = "$Work\task.done"; $cmd = "$Work\task.cmd"; $wrap = "$Work\task_wrap.ps1"

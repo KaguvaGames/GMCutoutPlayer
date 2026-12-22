@@ -2,7 +2,7 @@
 # It builds a copy of the project. Run it inside the logged-in desktop session (run_task.ps1 does that from SSH).
 #   powershell -ExecutionPolicy Bypass -File tools\windows\run_windows.ps1 [-Work <folder>] [-Project <folder>] [-Name <project name>] [-Run autotest+speed+shots | none]
 param(
-    [string]$Work = 'C:\lxt\cutoutplayer\win',
+    [string]$Work = (Join-Path $env:TEMP 'GMCutoutPlayer\win'),
     [string]$Project = '',
     [string]$Name = 'GMCutoutPlayer',
     [string]$Run = 'autotest',
