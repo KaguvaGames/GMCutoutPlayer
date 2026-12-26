@@ -19,6 +19,20 @@ cutout_update(hero);
 cutout_draw(hero);
 ```
 
+## When to use it
+
+**A good choice for:**
+
+- Cut-out characters made in SpriteLoop, played with their skins, part variants, masks and events.
+- Groups of characters that play the file's own frames: 200 took 3.3 ms a frame on our Windows PC.
+- Characters whose arm or item points at the mouse, or that swap single parts during play.
+
+**Better with something else:**
+
+- Short animations without skins or swapped parts: export the frames as pictures and use a normal sprite, which is lighter.
+- Many characters with smooth or changing animations: 50 took about 40 ms a frame on our Windows PC, so use sprites for crowds.
+- Hair, scarves and clothes that swing with physics: GMSkelPlayer has that, with characters made in Rigby2D.
+
 ## Quick start
 
 1. Copy the scripts `CutoutPlayer`, `CutoutPlayer_zip`, `CutoutPlayer_load`, `CutoutPlayer_pose` and `CutoutPlayer_draw`, and the shaders `shd_cutoutplayer`, `shd_cutoutplayer_mask`, `shd_cutoutplayer_page` and
